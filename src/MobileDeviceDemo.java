@@ -10,5 +10,6 @@ public class MobileDeviceDemo {
 
         System.out.println("Prototype:" + mobilPrototype);
         System.out.println("Clone:" + firstDevice);
+        System.out.println("");
     }
 }
