@@ -1,44 +1,27 @@
-public final class TabletBuilder implements MobileBuilder{
-
-    String ram = "16 GB";
-    String storage = "256 GB";
-    String brand = "Apple";
-    String batteryCapacity = "3800 mAh";
-    String screenSize = "10.1'";
-
+public final class TabletBuilder extends AbstractMobileBuilder {
 
     @Override
-    public MobileBuilder ram(String ram) {
-        this.ram = ram;
-        return this;
+    protected int defaultRam() {
+        return 16;
     }
 
     @Override
-    public MobileBuilder storage(String storage) {
-        this.storage = storage;
-        return this;
+    protected String defaultStorage() {
+        return "256 GB";
     }
 
     @Override
-    public MobileBuilder brand(String brand) {
-        this.brand = brand;
-        return this;
+    protected String defaultBrand() {
+        return "Apple";
     }
 
     @Override
-    public MobileBuilder batteryCapacity(String batteryCapacity) {
-        this.batteryCapacity = batteryCapacity;
-        return this;
+    protected String defaultBatteryCapacity() {
+        return "3800 mAh";
     }
 
     @Override
-    public MobileBuilder screenSize(String screenSize) {
-        this.screenSize = screenSize;
-        return this;
-    }
-
-    @Override
-    public MobileDevice build() {
-        return new MobileDevice(ram, storage, brand, batteryCapacity, screenSize);
+    protected String defaultScreenSize() {
+        return "10.1'";
     }
 }

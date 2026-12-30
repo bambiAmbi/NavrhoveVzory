@@ -1,6 +1,6 @@
 public interface MobileBuilder {
 
-    MobileBuilder ram(String ram);
+    MobileBuilder ram(int ram);
 
     MobileBuilder storage(String storage);
 
@@ -9,7 +9,6 @@ public interface MobileBuilder {
     MobileBuilder batteryCapacity(String batteryCapacity);
 
     MobileBuilder screenSize(String screenSize);
-
 
     MobileDevice build();
 
